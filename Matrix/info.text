@@ -1,0 +1,31 @@
+Command Summary Card
+
+CommandSimple Meaning
+
+git init :- Start watching this folder (once per project)
+git remote add origin <url> :- Link  your folder to GitHub (once per project)git add . :-  Pack ALL changed files into a bag
+git add filename.js :-  Pack only ONE specific file
+git commit -m "message" :- Take a snapshot with a label
+git push :- Upload snapshot to GitHub
+git status :- See which files are changed/staged
+git log :- See history of all your commits
+
+Bonus — Use git status Always
+
+Before adding/pushing, run:
+
+bashgit status
+
+It shows you exactly what files changed. Very helpful to understand what's happening.
+
+📌 When You Add AP or GP Folder Later
+
+Just create the folder, add your files, then:
+
+bashgit add .
+git commit -m "Add: AP series questions folder"
+git push
+
+GitHub will automatically show the new folder! 🎉
+
+Want me to also explain how to write a README.md for your repo so your GitHub profile looks impressive? It really stands out for CS students! 📄
