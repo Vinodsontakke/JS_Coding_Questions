@@ -14,7 +14,8 @@ Bonus — Use git status Always
 
 Before adding/pushing, run:
 
-bashgit status
+bash 
+git status
 
 It shows you exactly what files changed. Very helpful to understand what's happening.
 
@@ -22,7 +23,8 @@ It shows you exactly what files changed. Very helpful to understand what's happe
 
 Just create the folder, add your files, then:
 
-bashgit add .
+bash
+git add .
 git commit -m "Add: AP series questions folder"
 git push
 
