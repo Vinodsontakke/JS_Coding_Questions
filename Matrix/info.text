@@ -28,6 +28,6 @@ git add .
 git commit -m "Add: AP series questions folder"
 git push
 
-GitHub will automatically show the new folder! 🎉
+GitHub will automatically show the new folder! 
 
 Want me to also explain how to write a README.md for your repo so your GitHub profile looks impressive? It really stands out for CS students! 📄
